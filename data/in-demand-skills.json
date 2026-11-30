@@ -1,0 +1,106 @@
+{
+  "program": "msba",
+  "programName": "MS in Business Analytics",
+  "source": "MRE Entry-Level Roles & Skills Intelligence (27 October 2026)",
+  "sourceURL": "https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit",
+  "planAnchor": "strategies",
+  "planSelect": "jsp-target-select",
+  "roles": [
+    {
+      "id": "msba-1",
+      "title": "Analytics & AI Intern",
+      "codes": "[J25]",
+      "hard": "SQL; Python; dashboards; data quality; AI tools/experimentation.",
+      "soft": "Business framing; explanation; responsible judgment.",
+      "evidence": "Show baseline-to-improved analytics workflow with tests and ROI proxy.",
+      "eligibility": "Inmar 2027 sample role assignments differ; verify whether masters-level enrollment meets eligibility.",
+      "stage": "internship",
+      "builderKey": "data-analyst",
+      "planValue": "path-analytics"
+    },
+    {
+      "id": "msba-2",
+      "title": "Product / Customer Analytics Intern",
+      "codes": "[J26]",
+      "hard": "SQL; Python/R; product metrics; experiment design; visualization.",
+      "soft": "Curiosity; customer-centric communication; precision.",
+      "evidence": "One product funnel and evidence-supported retention recommendation.",
+      "eligibility": "nCino sample uses education/project evidence; verify level, dates and work location.",
+      "stage": "internship",
+      "builderKey": "marketing-analyst",
+      "planValue": "path-marketing"
+    },
+    {
+      "id": "msba-3",
+      "title": "Financial Data Science Intern (grad targeted)",
+      "codes": "[J40]",
+      "hard": "Python/SQL/R; model development; segmentation; risk/performance metrics.",
+      "soft": "Analytical judgment; explanation; collaboration.",
+      "evidence": "Demonstrate out-of-sample performance and a business decision threshold.",
+      "eligibility": "Toyota Financial Services sample specifically targets graduate-level students; exact degree/date criteria apply.",
+      "stage": "internship",
+      "builderKey": "data-scientist",
+      "planValue": "role-data-scientist"
+    },
+    {
+      "id": "msba-4",
+      "title": "Data Science / ML Intern (selective)",
+      "codes": "[J41]",
+      "hard": "Python/SQL; causal inference; statistics; pipelines; Git; ML.",
+      "soft": "Scientific skepticism; technical communication.",
+      "evidence": "Explain counterfactual, model drift and reproducible notebook with business metric.",
+      "eligibility": "Databricks sample explicitly targeted masters/PhD; more selective than general BI internship.",
+      "stage": "internship",
+      "builderKey": "data-scientist",
+      "planValue": "role-data-scientist"
+    },
+    {
+      "id": "msba-5",
+      "title": "Data Analyst / Decision Scientist Associate",
+      "codes": "[J29]",
+      "hard": "SQL; Python; experiment/metric analysis; visualization; statistical reasoning.",
+      "soft": "Translating complexity; story-driven recommendations.",
+      "evidence": "Make and defend a prioritization decision from imperfect data.",
+      "eligibility": "Capital One 2027 data analyst cohort has defined start window; degree eligibility must be checked.",
+      "stage": "full-time",
+      "builderKey": "data-analyst",
+      "planValue": "role-data-analyst"
+    },
+    {
+      "id": "msba-6",
+      "title": "Data & AI Analyst / Analytics Engineer",
+      "codes": "[J32]",
+      "hard": "Python/SQL; governance; data pipelines; cloud; ML/LLM concepts.",
+      "soft": "Responsible AI; stakeholder dialogue; integrity.",
+      "evidence": "Build source-to-dashboard lineage plus human-validated AI work product.",
+      "eligibility": "JPMorganChase 2027 Data & AI accepts bachelor/master in relevant quant discipline; degree windows apply.",
+      "stage": "full-time",
+      "builderKey": "tech-analyst",
+      "planValue": "path-tech"
+    },
+    {
+      "id": "msba-7",
+      "title": "Analytics / Business Strategy Associate",
+      "codes": "[J30]",
+      "hard": "SQL/Excel; market and operational analysis; modeling; metrics.",
+      "soft": "Case logic; persuasive presentation; teamwork.",
+      "evidence": "Present 1-page customer economics analysis and decision with alternatives.",
+      "eligibility": "Capital One BA 2027 track is selective; some jobs assess live cases and communication.",
+      "stage": "full-time",
+      "builderKey": "business-analyst",
+      "planValue": "role-business-analyst"
+    },
+    {
+      "id": "msba-8",
+      "title": "Applied Data Science / Product Analyst (selective)",
+      "codes": "[J42, J43]",
+      "hard": "Python/R/SQL; forecasting/experiments; product inference; ML evaluation.",
+      "soft": "Intellectual rigor; cross-functional influence.",
+      "evidence": "Show production-minded project: train/test, error analysis, bias check and stakeholder outcome.",
+      "eligibility": "Data scientist titles vary; employers often expect deeper math/coding than generic analytics and sometimes graduate research.",
+      "stage": "full-time",
+      "builderKey": "data-scientist",
+      "planValue": "role-data-scientist"
+    }
+  ]
+}
