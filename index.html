@@ -1570,6 +1570,7 @@ nav { border-bottom-width: 2px; }
 <!-- END CURATED LINKEDIN LEARNING CSS -->
 
 <style id="mre-brand-refresh-2026">.mre-brand-logo{display:block;width:210px;height:auto;max-width:none;flex:0 0 auto;object-fit:contain}.nav-brand{gap:10px!important;align-items:center!important}.mre-brand-signoff{background:#faf9f6;text-align:center;padding:19px 20px;border-top:1px solid #e7e1d4}.mre-brand-signoff img{display:block;width:min(300px,80vw);max-width:100%;height:auto;margin:0 auto}@media(max-width:1000px){.mre-brand-logo{width:165px}.nav-brand{gap:7px!important;padding-right:10px!important;margin-right:10px!important}}@media(max-width:650px){.mre-brand-logo{width:135px}.nav-title{font-size:11px!important}.nav-title span{font-size:10px!important}.mre-brand-signoff{padding:14px}}</style>
+<link rel="stylesheet" href="assets/in-demand-skills.css">
 </head>
 <body>
 <!-- NAVIGATION -->
@@ -1606,7 +1607,7 @@ nav { border-bottom-width: 2px; }
 <div class="nav-item">
 <button class="nav-drop-toggle" type="button">Build Evidence <i aria-hidden="true" class="ti ti-chevron-down"></i></button>
 <div class="nav-dropdown">
-<a class="nav-link" href="#skills">Skill Builder <span>Pick a role family and priority skill</span></a><a class="nav-link" href="#linkedin-learning">Curated Skill Clusters on LinkedIn Learning <span>Top technical and power-skill courses</span></a>
+<a class="nav-link" href="#mre-demand-skills">In-Demand Job Skills<span>Employer skills by target role and work sample</span></a><a class="nav-link" href="#skills">Skill Builder <span>Pick a role family and priority skill</span></a><a class="nav-link" href="#linkedin-learning">Curated Skill Clusters on LinkedIn Learning <span>Top technical and power-skill courses</span></a>
 <a class="nav-link" href="#curriculum">Connect to Curriculum Evidence <span>Translate coursework into proof</span></a>
 <a class="nav-link" href="#research">Resources <span>12Twenty, Handshake, Wake Network</span></a>
 </div>
@@ -1655,6 +1656,7 @@ nav { border-bottom-width: 2px; }
 <div class="section-desc">Use this page as a practical navigation map. The site works best when you move from outcome evidence, to pathway comparison, to employer and role research, to skill-building, and finally to a specific job-search plan you can discuss with your Career Coach.</div>
 </div>
 </div>
+<div class="mre-demand-compact"><p><strong>What skills do employers expect?</strong> Explore eight sourced entry-level role examples, identify a priority skill, and build credible work-sample evidence.</p><a href="#mre-demand-skills">Explore In-Demand Job Skills →</a></div>
 <div class="start-map-hero">
 <div>
 <div class="start-map-kicker">Recommended student workflow</div>
@@ -2698,7 +2700,8 @@ nav { border-bottom-width: 2px; }
 <div class="section-title">Job titles to explore</div>
 <div class="section-desc">The roles MSBA graduates have actually been hired into, grouped by function. Each card now connects a job-title family to employers with related MSBA hiring history, so students can translate role interest into a target-employer list.</div>
 </div>
-</div><div class="data-source-note"><strong>Verified outcomes data. </strong>Data source: PowerBI data → FDS Historical Job Titles and Employers → MSBA Employers and MSBA Job Titles, 2018–2025.</div><div class="return-link-row"><a class="return-link js-return-link" data-default-href="#pathways" href="#pathways"><i aria-hidden="true" class="ti ti-arrow-left"></i> Return to Pathways</a><a class="return-link" href="#pathways"><i aria-hidden="true" class="ti ti-road"></i> Pathways home</a></div>
+</div><div class="data-source-note"><strong>Verified outcomes data. </strong>Data source: PowerBI data → FDS Historical Job Titles and Employers → MSBA Employers and MSBA Job Titles, 2018–2025.</div><div class="mre-demand-compact"><p><strong>Next: translate job titles into proof.</strong> Compare current role-family skill signals with an employer-facing work sample.</p><a href="#mre-demand-skills">View In-Demand Job Skills →</a></div>
+<div class="return-link-row"><a class="return-link js-return-link" data-default-href="#pathways" href="#pathways"><i aria-hidden="true" class="ti ti-arrow-left"></i> Return to Pathways</a><a class="return-link" href="#pathways"><i aria-hidden="true" class="ti ti-road"></i> Pathways home</a></div>
 <div class="tab-bar">
 <button class="tab-btn active" onclick="switchRoleTab('all', this)">All titles</button>
 <button class="tab-btn" onclick="switchRoleTab('analytics', this)">Analytics / Data</button>
@@ -3002,6 +3005,26 @@ nav { border-bottom-width: 2px; }
 </div>
 <div class="divider"></div>
 <!-- SKILLS -->
+
+<section class="section mre-demand-section" id="mre-demand-skills" aria-labelledby="mreDemandHeading">
+ <div class="mre-demand-shell" id="mreDemandApp">
+  <div class="mre-demand-head">
+   <p class="mre-demand-kicker">WFUSB MRE | 2027 career preparation</p>
+   <h2 id="mreDemandHeading">In-Demand Job Skills</h2>
+   <p>Explore representative employer expectations for entry-level roles, choose a priority skill, and turn your learning into work samples and interview-ready evidence.</p>
+  </div>
+  <div class="mre-demand-body">
+   <div class="mre-demand-toolbar">
+    <div class="mre-demand-field"><label for="mreDemandStage">Opportunity type</label><select id="mreDemandStage"><option value="all">All role examples</option><option value="internship">Internship examples</option><option value="full-time">Full-time / early-career examples</option></select></div>
+    <div class="mre-demand-field"><label for="mreDemandRole">Select a target role</label><select id="mreDemandRole"><option value="">Loading sourced role profiles…</option></select></div>
+   </div>
+   <div class="mre-demand-detail" id="mreDemandDetail" aria-live="polite"><p>Loading role-specific skill profiles…</p></div>
+   <p class="mre-demand-status" id="mreDemandStatus" role="status" aria-live="polite"></p>
+  </div>
+  <div class="mre-demand-meta"><strong>Source and currency:</strong> WFUSB MRE, Entry-Level Roles &amp; Skills Intelligence, October 27, 2026. Eight illustrative coaching pathways per program, based on representative 2027 employer role examples, not a census of live openings. Skill signals are role-dependent; confirm current postings, eligibility, assessment requirements, and professional licensing with your career coach. Individual student skill choices remain in this browser view; no resume or personal data is uploaded by this feature. <a href="https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit" target="_blank" rel="noopener noreferrer">Research methodology</a>.</div>
+ </div>
+</section>
+<div class="divider"></div>
 <div id="skills">
 <div class="section">
 <div class="section-header">
@@ -5293,5 +5316,6 @@ nav { border-bottom-width: 2px; }
   });
 })();
 </script>
+<script src="assets/in-demand-skills.js" defer></script>
 </body>
 </html>
