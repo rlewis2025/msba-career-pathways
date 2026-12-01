@@ -1,0 +1,231 @@
+{
+  "program": "msba",
+  "status": "All cases and KPI records are illustrative, fictional and not live employer data",
+  "reviewed": "2026-11-30",
+  "cases": {
+    "msba-1": {
+      "problem": "Fictional case: Recurring reporting creates avoidable manual work.",
+      "deliverable": "Versioned SQL/Python pipeline and validated AI-assisted workflow",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Pipeline QA",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Reporting latency",
+          "unit": "hours",
+          "direction": "down",
+          "target": 6,
+          "start": 36
+        },
+        {
+          "name": "KPI attainment",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "msba-2": {
+      "problem": "Fictional case: Subscriber product experiences onboarding churn.",
+      "deliverable": "Customer funnel, cohort analysis and experiment plan",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Onboarding conversion",
+          "unit": "%",
+          "direction": "up",
+          "target": 20,
+          "start": 8
+        },
+        {
+          "name": "Day-30 retention",
+          "unit": "%",
+          "direction": "up",
+          "target": 78,
+          "start": 55
+        },
+        {
+          "name": "Experiment coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        }
+      ]
+    },
+    "msba-3": {
+      "problem": "Fictional case: Lender needs a transparent credit decision model.",
+      "deliverable": "Interpretable benchmark, calibration and model card",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Holdout recall",
+          "unit": "%",
+          "direction": "up",
+          "target": 85,
+          "start": 62
+        },
+        {
+          "name": "Calibration error",
+          "unit": "%",
+          "direction": "down",
+          "target": 4,
+          "start": 15
+        },
+        {
+          "name": "Validation coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        }
+      ]
+    },
+    "msba-4": {
+      "problem": "Fictional case: Churn predictor performs unevenly across groups.",
+      "deliverable": "Reproducible notebook, drift checks and executive model brief",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Validation F1",
+          "unit": "score",
+          "direction": "up",
+          "target": 0.83,
+          "start": 0.61
+        },
+        {
+          "name": "Missing features",
+          "unit": "%",
+          "direction": "down",
+          "target": 4,
+          "start": 15
+        },
+        {
+          "name": "Monitoring coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        }
+      ]
+    },
+    "msba-5": {
+      "problem": "Fictional case: Retailer must prioritize customer segments.",
+      "deliverable": "SQL decision model and dashboard recommendation",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Customer retention",
+          "unit": "%",
+          "direction": "up",
+          "target": 78,
+          "start": 55
+        },
+        {
+          "name": "Segment coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        },
+        {
+          "name": "KPI reconciliation",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "msba-6": {
+      "problem": "Fictional case: Enterprise analytics data pipelines lack traceability.",
+      "deliverable": "Source-to-dashboard lineage and human-validated AI audit",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Pipeline test coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        },
+        {
+          "name": "Data freshness",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Governance compliance",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "msba-7": {
+      "problem": "Fictional case: Pricing team is balancing customer value and acquisition spend.",
+      "deliverable": "Customer economics model and one-page executive decision",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Customer contribution",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Acquisition cost",
+          "unit": "USD",
+          "direction": "down",
+          "target": 45,
+          "start": 95
+        },
+        {
+          "name": "Model accuracy",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 72
+        }
+      ]
+    },
+    "msba-8": {
+      "problem": "Fictional case: Recommendation model shows segment performance differences.",
+      "deliverable": "Holdout evaluation, bias analysis and stakeholder memo",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Holdout precision",
+          "unit": "%",
+          "direction": "up",
+          "target": 85,
+          "start": 62
+        },
+        {
+          "name": "Segment error gap",
+          "unit": "%",
+          "direction": "down",
+          "target": 4,
+          "start": 15
+        },
+        {
+          "name": "Model documentation",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    }
+  }
+}
