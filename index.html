@@ -1571,6 +1571,7 @@ nav { border-bottom-width: 2px; }
 
 <style id="mre-brand-refresh-2026">.mre-brand-logo{display:block;width:210px;height:auto;max-width:none;flex:0 0 auto;object-fit:contain}.nav-brand{gap:10px!important;align-items:center!important}.mre-brand-signoff{background:#faf9f6;text-align:center;padding:19px 20px;border-top:1px solid #e7e1d4}.mre-brand-signoff img{display:block;width:min(300px,80vw);max-width:100%;height:auto;margin:0 auto}@media(max-width:1000px){.mre-brand-logo{width:165px}.nav-brand{gap:7px!important;padding-right:10px!important;margin-right:10px!important}}@media(max-width:650px){.mre-brand-logo{width:135px}.nav-title{font-size:11px!important}.nav-title span{font-size:10px!important}.mre-brand-signoff{padding:14px}}</style>
 <link rel="stylesheet" href="assets/in-demand-skills.css">
+<link rel="stylesheet" href="assets/mre-work-sample-lab.css">
 </head>
 <body>
 <!-- NAVIGATION -->
@@ -1607,6 +1608,7 @@ nav { border-bottom-width: 2px; }
 <div class="nav-item">
 <button class="nav-drop-toggle" type="button">Build Evidence <i aria-hidden="true" class="ti ti-chevron-down"></i></button>
 <div class="nav-dropdown">
+<a class="nav-link" href="#mre-evidence-lab">Work Sample Lab<span>Practice a role-specific case and prepare a coaching brief</span></a>
 <a class="nav-link" href="#mre-demand-skills">In-Demand Job Skills<span>Employer skills by target role and work sample</span></a><a class="nav-link" href="#skills">Skill Builder <span>Pick a role family and priority skill</span></a><a class="nav-link" href="#linkedin-learning">Curated Skill Clusters on LinkedIn Learning <span>Top technical and power-skill courses</span></a>
 <a class="nav-link" href="#curriculum">Connect to Curriculum Evidence <span>Translate coursework into proof</span></a>
 <a class="nav-link" href="#research">Resources <span>12Twenty, Handshake, Wake Network</span></a>
@@ -3022,6 +3024,88 @@ nav { border-bottom-width: 2px; }
    <p class="mre-demand-status" id="mreDemandStatus" role="status" aria-live="polite"></p>
   </div>
   <div class="mre-demand-meta"><strong>Source and currency:</strong> WFUSB MRE, Entry-Level Roles &amp; Skills Intelligence, October 27, 2026. Eight illustrative coaching pathways per program, based on representative 2027 employer role examples, not a census of live openings. Skill signals are role-dependent; confirm current postings, eligibility, assessment requirements, and professional licensing with your career coach. Individual student skill choices remain in this browser view; no resume or personal data is uploaded by this feature. <a href="https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit" target="_blank" rel="noopener noreferrer">Research methodology</a>.</div>
+ </div>
+</section>
+<div class="divider"></div>
+
+<section class="mre-lab" id="mre-evidence-lab" aria-labelledby="mreLabHeading">
+ <div id="mreWorkSampleLab">
+  <div class="mre-lab-header">
+   <p class="mre-lab-kicker">MS in Business Analytics · Career readiness and employability</p>
+   <h2 id="mreLabHeading">Work Sample Lab: Turn Skills into Proof</h2>
+   <p>Practice the work behind an entry-level role, develop evidence you can discuss in an interview, and prepare a focused MRE coaching conversation. You do not need prior professional authority to demonstrate applicable skills.</p>
+   <div class="mre-lab-stage"><span>1 · Select a role</span><span>2 · Analyze a case</span><span>3 · Validate evidence</span><span>4 · Prepare your story</span></div>
+  </div>
+  <div class="mre-lab-body">
+   <h3 class="mre-lab-section-title">1. Select a target role and practice challenge</h3>
+   <p class="mre-lab-subtitle">Eight role examples are connected to your program's October 2026 employer skill research. All business scenarios and practice numbers are fictional and are not evidence of real employer activity or job vacancies.</p>
+   <div class="mre-lab-form-row">
+    <div class="mre-lab-field"><label for="mreLabRole">Target role</label><select id="mreLabRole" data-requires-data disabled><option>Loading role profiles…</option></select></div>
+    <div class="mre-lab-field"><label for="mreLabScope">Evidence source</label><select id="mreLabScope"><option value="simulation">Simulated practice</option><option value="course">Coursework or academic project</option><option value="practicum">Practicum or applied project</option><option value="internship">Internship / work experience</option><option value="organization">Student organization or community impact</option></select></div>
+    <div class="mre-lab-field"><label for="mreLabTimeline">Preparation window</label><select id="mreLabTimeline"><option value="14 days">Two-week portfolio sprint</option><option value="7 days">One-week sprint</option><option value="30 days">30-day development plan</option></select></div>
+   </div>
+   <div class="mre-lab-grid">
+    <div class="mre-lab-panel highlight">
+     <div class="mre-lab-kicker-dark" id="mreLabSector">Role-linked practice scenario</div>
+     <h3 id="mreLabTitle">Explore a representative role</h3>
+     <p class="mre-lab-context" id="mreLabProblem">Select a role to view its work-sample case.</p>
+     <h4>Key indicators to analyze</h4>
+     <div class="mre-lab-tag-row" id="mreLabMetrics"></div>
+     <button class="mre-lab-action" id="mreLabSampleData" data-requires-data disabled type="button" style="margin:3px 0 16px">Download synthetic KPI dataset (CSV)</button>
+     <h4>Suggested student deliverable</h4>
+     <p id="mreLabSample"></p>
+     <p class="mre-lab-smallprint">Each dataset has 18 fictional KPI observations (three metrics × six months). Synthetic values are not real performance evidence and should be labeled as simulations in every portfolio or interview.</p>
+    </div>
+    <div class="mre-lab-panel">
+     <h3>2. Your preparation sprint</h3>
+     <ol class="mre-lab-steps" id="mreLabSteps"></ol>
+     <h4>Connect learning and application</h4>
+     <p>Draw on MS in Business Analytics coursework and practica or other experiential projects. <a href="https://lil.wfu.edu/" target="_blank" rel="noopener noreferrer">LinkedIn Learning through WFU</a> can supplement technical or professional skills.</p>
+     <div class="mre-lab-responsibility"><strong>Optional preparation tool, not an employer requirement</strong><p>Select a relevant artifact, check the specific posting, and confirm whether the assessment is appropriate with your MRE career coach.</p></div>
+    </div>
+   </div>
+   <div class="mre-lab-grid">
+    <div class="mre-lab-panel">
+     <h3>3. Evidence-readiness self-check</h3>
+     <p>Use these six prompts to prepare for an MRE Coaching Excellence Certifier conversation. A checked box indicates self-reported preparation, not verified proficiency.</p>
+     <div id="mreLabChecklist"></div>
+     <div class="mre-lab-progress-row"><span id="mreLabProgressText">0 of 6 checks completed</span><span>Self-reported</span></div>
+     <div class="mre-lab-progress-track" role="progressbar" aria-label="Evidence preparation checklist progress" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0"><div class="mre-lab-progress-fill" id="mreLabProgressFill"></div></div>
+     <p class="mre-lab-smallprint">Always distinguish hypothetical metrics from actual outcomes and your own contributions from shared team work.</p>
+    </div>
+    <div class="mre-lab-panel">
+     <h3>4. Practice an interview explanation</h3>
+     <h4>90-second project walkthrough</h4>
+     <p id="mreLabPitch"></p>
+     <h4>Interviewer follow-up</h4>
+     <p id="mreLabInterview"></p>
+     <h4>Truthful résumé wording scaffold</h4>
+     <p id="mreLabResume"></p>
+     <p class="mre-lab-smallprint">Use the scaffold only to describe work you can defend, with simulated projects labeled accurately.</p>
+    </div>
+   </div>
+   <div class="mre-lab-compose">
+    <h3 class="mre-lab-section-title">5. Build your coaching-preparation brief</h3>
+    <p class="mre-lab-examples">Explain your work sample, business judgment, individual contribution, checks, and next step. Only type information you are comfortable retaining in your browser session; do not enter private employer, student, client, or financial data.</p>
+    <div class="mre-lab-compose-grid">
+     <div class="mre-lab-field"><label for="mreLabArtifact">My artifact or project</label><textarea id="mreLabArtifact" maxlength="650" placeholder="What project, dashboard, model, workpaper or decision brief will I bring?"></textarea></div>
+     <div class="mre-lab-field"><label for="mreLabNotes">My business question and recommendation</label><textarea id="mreLabNotes" maxlength="650" placeholder="What is the decision, and why would I recommend a particular action?"></textarea></div>
+     <div class="mre-lab-field"><label for="mreLabOwnership">My individual contribution</label><textarea id="mreLabOwnership" maxlength="650" placeholder="What did I personally calculate, analyze, document, test or communicate?"></textarea></div>
+     <div class="mre-lab-field"><label for="mreLabValidation">Verification and limitations</label><textarea id="mreLabValidation" maxlength="650" placeholder="How were assumptions, calculations, sources, AI steps, and data limitations handled?"></textarea></div>
+     <div class="mre-lab-field"><label for="mreLabAction">Next development action</label><textarea id="mreLabAction" maxlength="650" placeholder="What will I complete before my next meeting with an MRE coach?"></textarea></div>
+    </div>
+    <div class="mre-lab-actions">
+     <button type="button" class="mre-lab-action primary" id="mreLabGenerate" data-requires-data disabled>Generate coaching brief</button>
+     <button type="button" class="mre-lab-action" id="mreLabDownload" data-requires-data disabled>Download editable TXT</button>
+     <button type="button" class="mre-lab-action" id="mreLabCopy" data-requires-data disabled>Copy preparation brief</button>
+     <a class="mre-lab-action" href="https://wfu.joinhandshake.com/" target="_blank" rel="noopener noreferrer">Meet with a career coach</a>
+     <a class="mre-lab-action" href="#mre-demand-skills">Compare role skill signals</a>
+    </div>
+    <p class="mre-lab-status" id="mreLabStatus" role="status" aria-live="polite">Loading role-linked cases…</p>
+    <div class="mre-lab-result" id="mreLabBrief" hidden><h3>My work-sample coaching brief</h3><pre id="mreLabResult"></pre></div>
+   </div>
+  </div>
+  <div class="mre-lab-note"><strong>Evidence and privacy:</strong> Based on <a href="https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit" target="_blank" rel="noopener noreferrer">MRE Entry-Level Roles &amp; Skills Intelligence (October 27, 2026)</a>. Simulated values, challenges and draft briefs are educational examples. The feature does not transmit student-entered information or verify professional proficiency; students choose whether to copy or download entries. Live employer requirements must be rechecked.</div>
  </div>
 </section>
 <div class="divider"></div>
@@ -5317,5 +5401,6 @@ nav { border-bottom-width: 2px; }
 })();
 </script>
 <script src="assets/in-demand-skills.js" defer></script>
+<script src="assets/mre-work-sample-lab.js" defer></script>
 </body>
 </html>
