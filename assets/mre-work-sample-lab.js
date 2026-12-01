@@ -149,6 +149,7 @@ function init(){
   $("mreLabRole").innerHTML=meta.roles.map(function(r){return '<option value="'+clean(r.id)+'">'+clean(r.title)+'</option>';}).join("");
   var d=$("mreDemandRole");current=d&&byId[d.value]?d.value:(meta.program==="msa"||meta.program==="msba"?meta.program+"-5":meta.program+"-1");
   $("mreLabRole").value=current;render();
+  Array.from(document.querySelectorAll("#mreWorkSampleLab [data-requires-data]")).forEach(function(el){el.disabled=false;});
   var skills=$("mreDemandDetail");
   if(skills){
    new MutationObserver(addLaunchButton).observe(skills,{childList:true});
