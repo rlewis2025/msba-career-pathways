@@ -57,6 +57,16 @@
   sectionView();
   window.addEventListener('hashchange', sectionView);
   window.addEventListener('popstate', sectionView);
+  // History API navigation can change the URL without a hashchange event.
+  ['pushState', 'replaceState'].forEach(function(method) {
+    var original = window.history[method];
+    if (typeof original !== 'function') return;
+    window.history[method] = function() {
+      var value = original.apply(this, arguments);
+      sectionView();
+      return value;
+    };
+  });
 
   // Track selected sections, outbound resource links, and pre-defined tool controls.
   // Never record form values or visitor-supplied text.
