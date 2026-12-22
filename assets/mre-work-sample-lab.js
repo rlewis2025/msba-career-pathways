@@ -124,8 +124,8 @@ function exportCSV(){
  });
  function q(z){return '"'+String(z==null?"":z).replace(/"/g,'""')+'"';}
  var csv=rows.map(function(row){return row.map(q).join(",");}).join("\r\n");
- downloadFile("WFUSB_"+meta.program.toUpperCase()+"_"+current+"_SYNTHETIC_KPI_DATA.csv",csv,"text/csv;charset=utf-8");
- say("Excel-compatible CSV downloaded. All 18 observations are synthetic; review metric definitions before analysis.");
+ downloadFile("WFUSB_"+meta.program.toUpperCase()+"_"+current+"_SAMPLE_KPI_DATA.csv",csv,"text/csv;charset=utf-8");
+ say("Excel-compatible CSV downloaded. These 18 sample values are for practice. Review the metric definitions before you begin.");
 }
 function copyBrief(){
  var s=coachingBrief();
