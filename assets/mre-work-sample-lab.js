@@ -101,7 +101,7 @@ function coachingBrief(){
  "",
  "IMPORTANT: Metrics, case and CSV are fabricated learning examples, not employer data or observed outcomes.",
  "Do not present modeled or simulated numbers as achieved results. Confirm all résumé/interview claims with evidence and a career coach.",
- "Research: https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit"
+ "Use public or fictional data and explain your assumptions."
  ].join("\n");
 }
 function downloadFile(name,content,type){
